@@ -1,0 +1,258 @@
+:root{
+    --primary-color : #503529;
+    --secondary-color : #FFF0E6;
+    --font-family: "Almarai", sans-serif;
+    --border-radius: 6px;
+    --gap: 24px;
+    --tileH: 280px; /* Height for left/right images */
+   
+    --image-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+
+}
+body{
+    font-family: var(--font-family);
+}
+
+.logo{
+    height: 48px;
+}
+.nav-link{
+    font-size: 20px;
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-style: normal;
+}
+.hero{
+    position: relative;
+}
+.hero img{
+    width: 100vw;
+    height: 663px;
+}
+.hero .title_content{
+    position: absolute;
+    top: 50%;              /* center vertically */
+    left: 50%;
+    transform: translate(-50%, -50%); 
+}
+.hero .title_box{
+   
+    background: rgba(255, 255, 255, 0.7); 
+    width: 460px; 
+    height: 161px;
+    width: 460px;
+    max-width: 90%;
+    height: auto;
+    min-height: 161px;
+    margin: 0 auto;
+    border-radius: var(--border-radius); 
+    transition: transform 0.5s ease;
+    
+}
+.hero .title_box:hover{
+    transform: scale(1.03);
+}
+
+.hero .btn_0{
+    position: absolute;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    height: 40px;
+    width: 203px;
+    transition: transform 0.5s ease
+    background-color 0.5s ease;
+  
+}
+.hero .btn_0:hover{
+    background-color: #6e4938;
+    transform: scale(1.03);
+}
+.about .image {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--border-radius);
+}
+
+
+.about .image img{
+  width: 100%;
+  aspect-ratio: 4 / 5;     
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+
+.about .image_content{
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 16px;
+
+  background: #fff;
+  border-radius: var(--border-radius);
+  padding: 14px 16px;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,.1);
+
+  width: min(85%, 340px);
+  font-size: clamp(14px, 1.5vw, 20px);
+
+  /* ✨ hover animation */
+  transition: 
+    transform .35s ease,
+    box-shadow .35s ease,
+   
+}
+
+.about .image_content:hover{
+  transform: translateX(-50%) translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0,0,0,.18);
+  
+}
+
+
+.about .image_content .clamp{
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+
+  overflow: hidden;
+  white-space: normal;
+
+  line-height: 1.3;
+  max-height: calc(1.3em * 2);
+}
+
+/* Services Section Styles */
+.services {
+    background-color: #fff;
+}
+
+
+
+
+
+
+/* Service Item */
+.service_item {
+    transition: transform 0.3s ease;
+}
+
+.service_item:hover {
+    transform: translateY(-5px);
+}
+
+/* Service Title */
+.service_title {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 0.75rem;
+}
+
+.service_title h4 {
+    font-weight: 700;
+    color: #333;
+    font-size: 1.5rem;
+    position: relative;
+    z-index: 1;
+    padding-left: 1rem;
+}
+
+/* Circle Background */
+.service_title::before {
+    content: "";
+    position: absolute;
+    width: 65px;
+    height: 65px;
+    background-color: #F1DBCD;
+    border-radius: 50%;
+    top: 30%;
+    left: -10px;
+    transform: translateY(-50%);
+    z-index: 0;
+    transition: all 0.3s ease;
+}
+
+.service_item:hover .service_title::before {
+    background-color: #e6c9b8;
+    transform: translateY(-50%) scale(1.1);
+}
+
+/* Service Content */
+.service_content {
+    color: #666;
+    line-height: 1.6;
+    font-size: 1rem;
+    position: relative;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.collage-wrapper {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--gap);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Column structure */
+.collage-column {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap);
+}
+
+/* Individual image containers */
+.collage-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: var(--border-radius);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.collage-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Images */
+.collage-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.collage-item:hover .collage-img {
+    transform: scale(1.03);
+}
+
+/* Height management */
+.left-column .collage-item,
+.right-column .collage-item {
+    height: var(--tileH);
+}
+
+.center-column .collage-item {
+    height: calc(var(--tileH) * 2 + var(--gap));
+}
+
+
+.footer{
+  background-color: var(--secondary-color);
+}
+
